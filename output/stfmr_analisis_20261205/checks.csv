@@ -1,0 +1,104 @@
+﻿category,target,check,value,ok,note
+膜厚校正,HM/FM,d* がフィット範囲内,4.403 nm,True,
+膜厚,HM/FM,単調非減少 (nom),,True,
+膜厚,HM/FM,単調非減少 (shift),,True,
+膜厚,HM/FM,単調非減少 (scale),,True,
+線幅,HM/FM bar4,alpha > 0,0.006432,True,
+線幅,HM/FM bar4,Delta0 >= 0 (2σ),0.574 mT,True,
+磁化,HM/FM bar4,Meff <= Ms,0.891,True,Meff/Ms
+ファイル,HM/FM bar4,絶対値法に必要なファイル,-,True,
+線幅,HM/FM bar6,alpha > 0,0.006472,True,
+線幅,HM/FM bar6,Delta0 >= 0 (2σ),0.761 mT,True,
+磁化,HM/FM bar6,Meff <= Ms,0.907,True,Meff/Ms
+ファイル,HM/FM bar6,絶対値法に必要なファイル,-,True,
+線幅,HM/FM bar8,alpha > 0,0.007668,True,
+線幅,HM/FM bar8,Delta0 >= 0 (2σ),0.522 mT,True,
+磁化,HM/FM bar8,Meff <= Ms,0.913,True,Meff/Ms
+ファイル,HM/FM bar8,絶対値法に必要なファイル,-,True,
+線幅,HM/FM bar10,alpha > 0,0.009438,True,
+線幅,HM/FM bar10,Delta0 >= 0 (2σ),-0.003 mT,True,
+磁化,HM/FM bar10,Meff <= Ms,0.913,True,Meff/Ms
+ファイル,HM/FM bar10,絶対値法に必要なファイル,-,True,
+線幅,HM/FM bar12,alpha > 0,0.009973,True,
+線幅,HM/FM bar12,Delta0 >= 0 (2σ),-0.297 mT,False,
+磁化,HM/FM bar12,Meff <= Ms,0.913,True,Meff/Ms
+ファイル,HM/FM bar12,絶対値法に必要なファイル,-,True,
+線幅,HM/FM bar14,alpha > 0,0.009679,True,
+線幅,HM/FM bar14,Delta0 >= 0 (2σ),-0.308 mT,False,
+磁化,HM/FM bar14,Meff <= Ms,0.913,True,Meff/Ms
+ファイル,HM/FM bar14,絶対値法に必要なファイル,-,True,
+線幅,HM/FM bar16,alpha > 0,0.009438,True,
+線幅,HM/FM bar16,Delta0 >= 0 (2σ),-0.248 mT,False,
+磁化,HM/FM bar16,Meff <= Ms,0.916,True,Meff/Ms
+ファイル,HM/FM bar16,絶対値法に必要なファイル,-,True,
+線幅,HM/FM bar18,alpha > 0,0.009506,True,
+線幅,HM/FM bar18,Delta0 >= 0 (2σ),-0.265 mT,False,
+磁化,HM/FM bar18,Meff <= Ms,0.917,True,Meff/Ms
+ファイル,HM/FM bar18,絶対値法に必要なファイル,-,True,
+線幅,HM/FM bar20,alpha > 0,0.009158,True,
+線幅,HM/FM bar20,Delta0 >= 0 (2σ),-0.148 mT,True,
+磁化,HM/FM bar20,Meff <= Ms,0.919,True,Meff/Ms
+ファイル,HM/FM bar20,絶対値法に必要なファイル,-,True,
+膜厚校正,Ti/HM/FM,d* がフィット範囲内,5.231 nm,True,
+膜厚,Ti/HM/FM,単調非減少 (nom),,True,
+膜厚,Ti/HM/FM,単調非減少 (shift),,True,
+膜厚,Ti/HM/FM,単調非減少 (scale),,True,
+線幅,Ti/HM/FM bar4,alpha > 0,0.00761,True,
+線幅,Ti/HM/FM bar4,Delta0 >= 0 (2σ),0.252 mT,True,
+磁化,Ti/HM/FM bar4,Meff <= Ms,0.903,True,Meff/Ms
+ファイル,Ti/HM/FM bar4,絶対値法に必要なファイル,-,True,
+線幅,Ti/HM/FM bar5,alpha > 0,0.007697,True,
+線幅,Ti/HM/FM bar5,Delta0 >= 0 (2σ),0.345 mT,True,
+磁化,Ti/HM/FM bar5,Meff <= Ms,0.903,True,Meff/Ms
+ファイル,Ti/HM/FM bar5,絶対値法に必要なファイル,-,True,
+線幅,Ti/HM/FM bar6,alpha > 0,0.007853,True,
+線幅,Ti/HM/FM bar6,Delta0 >= 0 (2σ),0.338 mT,True,
+磁化,Ti/HM/FM bar6,Meff <= Ms,0.906,True,Meff/Ms
+ファイル,Ti/HM/FM bar6,絶対値法に必要なファイル,-,True,
+線幅,Ti/HM/FM bar8,alpha > 0,0.007966,True,
+線幅,Ti/HM/FM bar8,Delta0 >= 0 (2σ),0.309 mT,True,
+磁化,Ti/HM/FM bar8,Meff <= Ms,0.907,True,Meff/Ms
+ファイル,Ti/HM/FM bar8,絶対値法に必要なファイル,-,True,
+線幅,Ti/HM/FM bar9,alpha > 0,0.007978,True,
+線幅,Ti/HM/FM bar9,Delta0 >= 0 (2σ),0.304 mT,True,
+磁化,Ti/HM/FM bar9,Meff <= Ms,0.908,True,Meff/Ms
+ファイル,Ti/HM/FM bar9,絶対値法に必要なファイル,-,True,
+線幅,Ti/HM/FM bar10,alpha > 0,0.007996,True,
+線幅,Ti/HM/FM bar10,Delta0 >= 0 (2σ),0.313 mT,True,
+磁化,Ti/HM/FM bar10,Meff <= Ms,0.906,True,Meff/Ms
+ファイル,Ti/HM/FM bar10,絶対値法に必要なファイル,-,True,
+線幅,Ti/HM/FM bar11,alpha > 0,0.008151,True,
+線幅,Ti/HM/FM bar11,Delta0 >= 0 (2σ),0.223 mT,True,
+磁化,Ti/HM/FM bar11,Meff <= Ms,0.910,True,Meff/Ms
+ファイル,Ti/HM/FM bar11,絶対値法に必要なファイル,-,True,
+線幅,Ti/HM/FM bar12,alpha > 0,0.008174,True,
+線幅,Ti/HM/FM bar12,Delta0 >= 0 (2σ),0.214 mT,True,
+磁化,Ti/HM/FM bar12,Meff <= Ms,0.908,True,Meff/Ms
+ファイル,Ti/HM/FM bar12,絶対値法に必要なファイル,-,True,
+線幅,Ti/HM/FM bar13,alpha > 0,0.008186,True,
+線幅,Ti/HM/FM bar13,Delta0 >= 0 (2σ),0.210 mT,True,
+磁化,Ti/HM/FM bar13,Meff <= Ms,0.909,True,Meff/Ms
+ファイル,Ti/HM/FM bar13,絶対値法に必要なファイル,amr,False,
+線幅,Ti/HM/FM bar14,alpha > 0,0.00835,True,
+線幅,Ti/HM/FM bar14,Delta0 >= 0 (2σ),0.150 mT,True,
+磁化,Ti/HM/FM bar14,Meff <= Ms,0.910,True,Meff/Ms
+ファイル,Ti/HM/FM bar14,絶対値法に必要なファイル,-,True,
+線幅,Ti/HM/FM bar16,alpha > 0,0.008327,True,
+線幅,Ti/HM/FM bar16,Delta0 >= 0 (2σ),0.158 mT,True,
+磁化,Ti/HM/FM bar16,Meff <= Ms,0.909,True,Meff/Ms
+ファイル,Ti/HM/FM bar16,絶対値法に必要なファイル,-,True,
+線幅,Ti/HM/FM bar18,alpha > 0,0.008388,True,
+線幅,Ti/HM/FM bar18,Delta0 >= 0 (2σ),0.144 mT,True,
+磁化,Ti/HM/FM bar18,Meff <= Ms,0.909,True,Meff/Ms
+ファイル,Ti/HM/FM bar18,絶対値法に必要なファイル,-,True,
+線幅,Ti/HM/FM bar20,alpha > 0,0.008423,True,
+線幅,Ti/HM/FM bar20,Delta0 >= 0 (2σ),0.126 mT,True,
+磁化,Ti/HM/FM bar20,Meff <= Ms,0.910,True,Meff/Ms
+ファイル,Ti/HM/FM bar20,絶対値法に必要なファイル,-,True,
+パワー依存,Ti/HM/FM bar20,VS ∝ P^n,n = 0.992,True,
+パワー依存,Ti/HM/FM bar20,VA ∝ P^n,n = 0.988,True,
+設定,HM/FM,Ms の出典,(空),False,
+設定,HM/FM,γ の出典,(空),False,
+設定,Ti/HM/FM,Ms の出典,(空),False,
+設定,Ti/HM/FM,γ の出典,(空),False,
+設定,-,符号因子 s,None,False,未設定の間は符号未確定
