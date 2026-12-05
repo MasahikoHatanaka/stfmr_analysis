@@ -1,0 +1,52 @@
+# ST-FMR 解析の設定（仕様書 docs/physics.md の §2.5, §6.5 などに対応）
+# 単位はすべて SI。
+
+materials:                      # §2.5
+  FM:
+    Py:
+      composition: Ni81Fe19
+      Ms: 8.0e5                 # [A/m] 文献値
+      Ms_source: ""             # 【要記入】著者, 誌名, 巻, ページ (年)
+      t_dead: 0.0               # [m] 磁気的デッドレイヤー
+      t_dead_source: ""
+      gamma_over_2pi: 28.0e9    # [Hz/T] 固定値
+      gamma_source: ""
+  default_FM: Py
+
+stacks:                         # §2.1
+  "HM/FM":
+    FM: Py
+    t_FM: 5.0e-9                # [m] FM の公称膜厚
+    d_Ti: 0.0
+  "Ti/HM/FM":
+    FM: Py
+    t_FM: 5.0e-9
+    d_Ti: 10.0e-9
+
+layout:                         # §2.2, §6.5（3 層膜・2 層膜で共通）
+  x1: 1.0e-3                    # [m] 1 番のバーの中心位置
+  pitch: 0.6e-3                 # [m] バー間隔
+  bar_width: 8.0e-6             # [m] w
+  bar_length: 180.0e-6          # [m] L（4 端子抵抗を測る区間の長さ）
+
+wedge:                          # §6.1（Hf、3 層膜・2 層膜で共通）
+  rate: 0.0475e-9               # [m/s]
+  shutter_speed: 0.08e-3        # [m/s]
+  start_position: 2.0e-3        # [m]
+  duration: 187.5               # [s]
+
+reference:                      # §6.2（ファイルはマニフェストで指定）
+  "HM/FM": {d_ref: 3.0e-9}
+  "Ti/HM/FM": {d_ref: 3.0e-9}
+
+calibration:                    # §6.2
+  modes: [shift, scale]
+  fit_bars: [5, 25]             # (E2.2), (E6.2) のフィットに使うバーの番号の範囲
+
+lineshape:                      # §3.1
+  min_abs_field_mT: 10.0        # これより |μ0H| が小さい点はフィットに使わない
+  window_in_linewidths: 12.0    # 共鳴の周り ±(この数)×Δ の範囲で再フィットする
+
+torque:                         # §3.3
+  sign_factor: null             # s = +1 / -1。sub/Py/Pt/cap の測定後に決める。null の間は「符号未確定」
+  sign_reference_file: null     # s を決めた Pt 試料の測定ファイル
