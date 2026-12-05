@@ -1,0 +1,387 @@
+# ST-FMR 解析のマニフェスト（使うファイルを明示的に列挙する）
+# パスはすべて data_root からの相対パス。
+# ここに書かれていないファイルが data_root 以下にあると、処理の前に一覧を表示する（仕様書 §10.1）。
+# 「要確認」のコメントがある箇所は、候補が複数あったため自動で 1 つ選んだもの。
+
+data_root: ../stfmr_analisis_20261115
+
+stacks:
+  "HM/FM":
+    four_terminal:            # 傾斜膜のバーの 4 端子抵抗（無磁場）。キーは sample_id
+      1: 20261026_Hf_Py/04_2026-10-26_1.csv
+      2: 20261026_Hf_Py/04_2026-10-26_2.csv
+      3: 20261026_Hf_Py/04_2026-10-26_3.csv
+      4: 20261026_Hf_Py/04_2026-10-26_4.csv
+      5: 20261026_Hf_Py/04_2026-10-26_5.csv
+      6: 20261026_Hf_Py/04_2026-10-26_6.csv
+      7: 20261026_Hf_Py/04_2026-10-26_7.csv
+      8: 20261026_Hf_Py/04_2026-10-26_8.csv
+      9: 20261026_Hf_Py/04_2026-10-26_9.csv
+      10: 20261026_Hf_Py/04_2026-10-26_10.csv
+      11: 20261026_Hf_Py/04_2026-10-26_11.csv
+      12: 20261026_Hf_Py/04_2026-10-26_12.csv
+      13: 20261026_Hf_Py/04_2026-10-26_13.csv
+      14: 20261026_Hf_Py/04_2026-10-26_14.csv
+      15: 20261026_Hf_Py/04_2026-10-26_15.csv
+      16: 20261026_Hf_Py/04_2026-10-26_16.csv
+      17: 20261026_Hf_Py/04_2026-10-26_17.csv
+      18: 20261026_Hf_Py/04_2026-10-26_18.csv
+      19: 20261026_Hf_Py/04_2026-10-26_19.csv
+      20: 20261026_Hf_Py/04_2026-10-26_20.csv
+      21: 20261026_Hf_Py/04_2026-10-26_21.csv
+      22: 20261026_Hf_Py/04_2026-10-26_22.csv
+      23: 20261026_Hf_Py/04_2026-10-26_23.csv
+      24: 20261026_Hf_Py/04_2026-10-26_24.csv
+      25: 20261026_Hf_Py/04_2026-10-26_25.csv
+      26: 20261026_Hf_Py/04_2026-10-26_26.csv
+    reference:                # reference サンプルの 4 端子抵抗
+      - 20261124_ref_Hf_Py/04102026-11-24_1.csv
+      - 20261124_ref_Hf_Py/04112026-11-24_1.csv
+      - 20261124_ref_Hf_Py/04122026-11-24_1.csv
+      - 20261124_ref_Hf_Py/04132026-11-24_1.csv
+      - 20261124_ref_Hf_Py/04142026-11-24_1.csv
+    bars:                     # ST-FMR を測ったバー。キーは sample_id
+      4:
+        stfmr:
+          - Py(5)_Hf(s)/04/04/data/ST-FMR_2026-11-15_2-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)/04/04/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)/04/04/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)/04/04/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)/04/04/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)/04/04/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)/04/04/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)/04/04/data/AMR_2026-11-15_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)/04/04/data/JHDC_2026-11-15_4-10.0s-.csv
+        jhrf: Py(5)_Hf(s)/04/04/data/JHRF_2026-11-15_3-10.0s-0.1mA-11.0GHz.csv
+      6:
+        stfmr:
+          - Py(5)_Hf(s)/04/06/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)/04/06/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)/04/06/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)/04/06/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)/04/06/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)/04/06/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)/04/06/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)/04/06/data/AMR_2026-11-15_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)/04/06/data/JHDC_2026-11-15_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)/04/06/data/JHRF_2026-11-15_4-10.0s-0.1mA-11.0GHz.csv
+      8:
+        stfmr:
+          - Py(5)_Hf(s)/04/08/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)/04/08/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)/04/08/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)/04/08/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)/04/08/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)/04/08/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)/04/08/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)/04/08/data/AMR_2026-11-15_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)/04/08/data/JHDC_2026-11-15_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)/04/08/data/JHRF_2026-11-15_1-10.0s-0.1mA-11.0GHz.csv
+      10:
+        stfmr:
+          - Py(5)_Hf(s)/04/10/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)/04/10/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)/04/10/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)/04/10/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)/04/10/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)/04/10/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)/04/10/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)/04/10/data/AMR_2026-11-15_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)/04/10/data/JHDC_2026-11-15_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)/04/10/data/JHRF_2026-11-15_1-10.0s-0.1mA-11.0GHz.csv
+      12:
+        stfmr:
+          - Py(5)_Hf(s)/04/12/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)/04/12/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)/04/12/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)/04/12/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)/04/12/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)/04/12/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)/04/12/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)/04/12/data/AMR_2026-11-15_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)/04/12/data/JHDC_2026-11-15_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)/04/12/data/JHRF_2026-11-15_1-10.0s-0.1mA-11.0GHz.csv
+      14:
+        stfmr:
+          - Py(5)_Hf(s)/04/14/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)/04/14/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)/04/14/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)/04/14/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)/04/14/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)/04/14/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)/04/14/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)/04/14/data/AMR_2026-11-15_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)/04/14/data/JHDC_2026-11-15_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)/04/14/data/JHRF_2026-11-15_5-10.0s-0.1mA-11.0GHz.csv
+      16:
+        stfmr:
+          - Py(5)_Hf(s)/04/16/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)/04/16/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)/04/16/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)/04/16/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)/04/16/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)/04/16/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)/04/16/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)/04/16/data/AMR_2026-11-15_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)/04/16/data/JHDC_2026-11-15_2-10.0s-.csv
+        jhrf: Py(5)_Hf(s)/04/16/data/JHRF_2026-11-15_3-10.0s-0.1mA-11.0GHz.csv
+      18:
+        stfmr:
+          - Py(5)_Hf(s)/04/18/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)/04/18/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)/04/18/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)/04/18/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)/04/18/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)/04/18/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)/04/18/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)/04/18/data/AMR_2026-11-15_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)/04/18/data/JHDC_2026-11-15_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)/04/18/data/JHRF_2026-11-15_3-10.0s-0.1mA-11.0GHz.csv
+      20:
+        stfmr:
+          - Py(5)_Hf(s)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)/04/20/data/AMR_2026-11-15_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)/04/20/data/JHDC_2026-11-15_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)/04/20/data/JHRF_2026-11-15_2-10.0s-0.1mA-11.0GHz.csv
+
+  "Ti/HM/FM":
+    four_terminal:            # 傾斜膜のバーの 4 端子抵抗（無磁場）。キーは sample_id
+      1: 20261026_Ti_Hf_Py/04_012026-10-26_1.csv
+      2: 20261026_Ti_Hf_Py/04_012026-10-26_2.csv
+      3: 20261026_Ti_Hf_Py/04_012026-10-26_3.csv
+      4: 20261026_Ti_Hf_Py/04_012026-10-26_4.csv
+      5: 20261026_Ti_Hf_Py/04_012026-10-26_5.csv
+      6: 20261026_Ti_Hf_Py/04_012026-10-26_6.csv
+      7: 20261026_Ti_Hf_Py/04_012026-10-26_7.csv
+      8: 20261026_Ti_Hf_Py/04_012026-10-26_8.csv
+      9: 20261026_Ti_Hf_Py/04_012026-10-26_9.csv
+      10: 20261026_Ti_Hf_Py/04_012026-10-26_10.csv
+      11: 20261026_Ti_Hf_Py/04_012026-10-26_11.csv
+      12: 20261026_Ti_Hf_Py/04_012026-10-26_12.csv
+      13: 20261026_Ti_Hf_Py/04_012026-10-26_13.csv
+      14: 20261026_Ti_Hf_Py/04_012026-10-26_14.csv
+      15: 20261026_Ti_Hf_Py/04_012026-10-26_15.csv
+      16: 20261026_Ti_Hf_Py/04_012026-10-26_16.csv
+      17: 20261026_Ti_Hf_Py/04_012026-10-26_17.csv
+      18: 20261026_Ti_Hf_Py/04_012026-10-26_18.csv
+      19: 20261026_Ti_Hf_Py/04_012026-10-26_19.csv
+      20: 20261026_Ti_Hf_Py/04_012026-10-26_20.csv
+      21: 20261026_Ti_Hf_Py/04_012026-10-26_21.csv
+      22: 20261026_Ti_Hf_Py/04_012026-10-26_22.csv
+      23: 20261026_Ti_Hf_Py/04_012026-10-26_23.csv
+      24: 20261026_Ti_Hf_Py/04_012026-10-26_24.csv
+      25: 20261026_Ti_Hf_Py/04_012026-10-26_25.csv
+      26: 20261026_Ti_Hf_Py/04_012026-10-26_26.csv
+    reference:                # reference サンプルの 4 端子抵抗
+      - 20261124_ref_Ti_Hf_Py/04102026-11-24_1.csv
+      - 20261124_ref_Ti_Hf_Py/04112026-11-24_1.csv
+      - 20261124_ref_Ti_Hf_Py/04122026-11-24_1.csv
+      - 20261124_ref_Ti_Hf_Py/04132026-11-24_1.csv
+      - 20261124_ref_Ti_Hf_Py/04132026-11-24_2.csv
+    bars:                     # ST-FMR を測ったバー。キーは sample_id
+      4:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/04/data/ST-FMR_2026-11-03_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/04/data/ST-FMR_2026-11-03_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/04/data/ST-FMR_2026-11-03_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/04/data/ST-FMR_2026-11-03_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/04/data/ST-FMR_2026-11-03_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/04/data/ST-FMR_2026-11-03_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/04/data/ST-FMR_2026-11-03_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)_Ti(10)/04/04/data/AMR_2026-11-03_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/04/data/JHDC_2026-11-03_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/04/data/JHRF_2026-11-03_1-10.0s-0.1mA-11.0GHz.csv
+      5:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/05/data/ST-FMR_2026-11-04_2-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/05/data/ST-FMR_2026-11-04_2-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/05/data/ST-FMR_2026-11-04_2-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/05/data/ST-FMR_2026-11-04_2-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/05/data/ST-FMR_2026-11-04_2-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/05/data/ST-FMR_2026-11-04_2-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/05/data/ST-FMR_2026-11-04_2-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)_Ti(10)/04/05/data/AMR_2026-11-04_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/05/data/JHDC_2026-11-04_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/05/data/JHRF_2026-11-04_1-10.0s-0.1mA-11.0GHz.csv
+      6:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/06/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/06/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/06/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/06/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/06/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/06/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/06/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)_Ti(10)/04/06/data/AMR_2026-11-04_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/06/data/JHDC_2026-11-04_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/06/data/JHRF_2026-11-04_3-10.0s-0.1mA-11.0GHz.csv
+      8:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/08/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/08/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/08/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/08/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/08/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/08/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/08/data/ST-FMR_2026-11-04_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)_Ti(10)/04/08/data/AMR_2026-11-04_2-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/08/data/JHDC_2026-11-04_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/08/data/JHRF_2026-11-04_2-10.0s-0.1mA-11.0GHz.csv
+      9:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/09/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/09/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/09/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/09/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/09/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/09/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/09/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)_Ti(10)/04/09/data/AMR_2026-11-19_2-0.1mA-5.0V.csv   # 要確認: 候補が 2 個。番号の最も大きいものを選んだ
+        #   候補: Py(5)_Hf(s)_Ti(10)/04/09/data/AMR_2026-11-19_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/09/data/JHDC_2026-11-19_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/09/data/JHRF_2026-11-19_1-10.0s-0.1mA-11.0GHz.csv
+      10:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/10/data/ST-FMR_2026-11-03_1-135.0deg-10.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/10/data/ST-FMR_2026-11-03_1-135.0deg-10.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/10/data/ST-FMR_2026-11-03_1-135.0deg-10.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/10/data/ST-FMR_2026-11-03_1-135.0deg-10.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/10/data/ST-FMR_2026-11-03_1-135.0deg-10.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/10/data/ST-FMR_2026-11-03_1-135.0deg-10.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/10/data/ST-FMR_2026-11-03_1-135.0deg-10.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)_Ti(10)/04/10/data/AMR_2026-11-03_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/10/data/JHDC_2026-11-03_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/10/data/JHRF_2026-11-03_1-10.0s-0.1mA-11.0GHz.csv
+      11:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/11/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/11/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/11/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/11/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/11/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/11/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/11/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)_Ti(10)/04/11/data/AMR_2026-11-19_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/11/data/JHDC_2026-11-19_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/11/data/JHRF_2026-11-19_3-10.0s-0.1mA-11.0GHz.csv   # 要確認: 候補が 3 個。番号の最も大きいものを選んだ
+        #   候補: Py(5)_Hf(s)_Ti(10)/04/11/data/JHRF_2026-11-19_1-10.0s-0.1mA-11.0GHz.csv
+        #   候補: Py(5)_Hf(s)_Ti(10)/04/11/data/JHRF_2026-11-19_2-10.0s-0.1mA-11.0GHz.csv
+      12:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/12/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/12/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/12/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/12/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/12/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/12/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/12/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)_Ti(10)/04/12/data/AMR_2026-11-05_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/12/data/JHDC_2026-11-05_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/12/data/JHRF_2026-11-05_3-10.0s-0.1mA-11.0GHz.csv
+      13:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/13/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/13/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/13/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/13/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/13/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/13/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/13/data/ST-FMR_2026-11-19_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: null               # 要確認: ファイルがない（このバーは絶対値法を実行できない）
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/13/data/JHDC_2026-11-19_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/13/data/JHRF_2026-11-19_1-10.0s-0.1mA-11.0GHz.csv
+      14:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/14/data/ST-FMR_2026-11-05_2-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/14/data/ST-FMR_2026-11-05_2-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/14/data/ST-FMR_2026-11-05_2-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/14/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/14/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/14/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/14/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)_Ti(10)/04/14/data/AMR_2026-11-05_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/14/data/JHDC_2026-11-05_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/14/data/JHRF_2026-11-05_7-10.0s-0.1mA-11.0GHz_bestcondition.csv
+      16:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/16/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/16/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/16/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/16/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/16/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/16/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/16/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)_Ti(10)/04/16/data/AMR_2026-11-05_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/16/data/JHDC_2026-11-05_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/16/data/JHRF_2026-11-05_3-10.0s-0.1mA-11.0GHz.csv
+      18:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/18/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/18/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/18/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/18/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/18/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/18/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/18/data/ST-FMR_2026-11-05_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)_Ti(10)/04/18/data/AMR_2026-11-06_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/18/data/JHDC_2026-11-06_1-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/18/data/JHRF_2026-11-05_5-10.0s-0.1mA-11.0GHz.csv
+      20:
+        stfmr:
+          - Py(5)_Hf(s)_Ti(10)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-8.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-9.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-10.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-12.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-13.0GHz.csv
+          - Py(5)_Hf(s)_Ti(10)/04/20/data/ST-FMR_2026-11-15_1-135.0deg-100.0mW-14.0GHz.csv
+        amr: Py(5)_Hf(s)_Ti(10)/04/20/data/AMR_2026-11-15_1-0.1mA-5.0V.csv
+        jhdc: Py(5)_Hf(s)_Ti(10)/04/20/data/JHDC_2026-11-15_2-10.0s-.csv
+        jhrf: Py(5)_Hf(s)_Ti(10)/04/20/data/JHRF_2026-11-15_1-10.0s-0.1mA-11.0GHz.csv
+
+dependence:                     # 1 測定点での条件依存性（仕様書 §7）
+  stack: "Ti/HM/FM"
+  sample_id: 20
+  calibration:                  # I_rf と dR/dphi に使うファイル
+    amr: Py(5)_Hf(s)_Ti(10)/04/20/data/AMR_2026-11-15_1-0.1mA-5.0V.csv
+    jhdc: Py(5)_Hf(s)_Ti(10)/04/20/data/JHDC_2026-11-15_2-10.0s-.csv
+    jhrf: Py(5)_Hf(s)_Ti(10)/04/20/data/JHRF_2026-11-15_1-10.0s-0.1mA-11.0GHz.csv
+  frequency:
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/frequency/ST-FMR_2026-11-15_1-135.0deg-100.0mW-5.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/frequency/ST-FMR_2026-11-15_1-135.0deg-100.0mW-6.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/frequency/ST-FMR_2026-11-15_1-135.0deg-100.0mW-7.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/frequency/ST-FMR_2026-11-15_1-135.0deg-100.0mW-8.0GHz - コピー.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/frequency/ST-FMR_2026-11-15_1-135.0deg-100.0mW-9.0GHz - コピー.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/frequency/ST-FMR_2026-11-15_1-135.0deg-100.0mW-10.0GHz - コピー.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/frequency/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz - コピー.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/frequency/ST-FMR_2026-11-15_1-135.0deg-100.0mW-12.0GHz - コピー.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/frequency/ST-FMR_2026-11-15_1-135.0deg-100.0mW-13.0GHz - コピー.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/frequency/ST-FMR_2026-11-15_1-135.0deg-100.0mW-14.0GHz - コピー.csv
+  power:
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/power/ST-FMR_2026-11-15_1-135.0deg-10.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/power/ST-FMR_2026-11-15_1-135.0deg-30.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/power/ST-FMR_2026-11-15_1-135.0deg-50.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/power/ST-FMR_2026-11-15_1-135.0deg-75.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/power/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz - コピー.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/power/ST-FMR_2026-11-15_1-135.0deg-150.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/power/ST-FMR_2026-11-15_1-135.0deg-200.0mW-11.0GHz.csv
+  angle:   # 要確認: data_probeangleadjust/angle（2026-11-18）にも角度依存のデータがある
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-0.0deg-100.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-15.0deg-100.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-30.0deg-100.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-45.0deg-100.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-60.0deg-100.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-75.0deg-100.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-90.0deg-100.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-105.0deg-100.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-120.0deg-100.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-135.0deg-100.0mW-11.0GHz - コピー.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-150.0deg-100.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-165.0deg-100.0mW-11.0GHz.csv
+    - Py(5)_Hf(s)_Ti(10)/04/20/data/angle/ST-FMR_2026-11-15_1-180.0deg-100.0mW-11.0GHz.csv
